@@ -1,5 +1,6 @@
 import type { ProductDetail } from "@/data/product-details";
 import { mednutAssets } from "@/data/mednut-assets";
+import { productNutrition } from "@/data/product-nutrition";
 import { FramedLogo } from "@/components/shared/FramedLogo";
 
 const productAssets: Record<
@@ -79,6 +80,7 @@ export function getProductAsset(product: ProductDetail) {
 
 export function ProductVisual({ product }: { product: ProductDetail }) {
   const asset = getProductAsset(product);
+  const flavors = productNutrition[product.slug]?.productInformation?.flavors;
 
   return (
     <div className="relative overflow-hidden rounded-[2.5rem] bg-white p-5 shadow-2xl shadow-black/5 ring-1 ring-black/5 md:p-7">
@@ -148,13 +150,13 @@ export function ProductVisual({ product }: { product: ProductDetail }) {
         <div className="mt-5 grid grid-cols-2 gap-3">
           <div className="rounded-2xl bg-[#f8fcfa] p-4 ring-1 ring-black/5">
             <p className="text-[11px] font-black uppercase tracking-[0.2em] text-[#6b7280]">
-              Kategori
+              Varian Rasa
             </p>
             <p
               className="mt-2 text-sm font-black"
               style={{ color: product.theme.primary }}
             >
-              {product.category}
+              {flavors?.length ? flavors.join(", ") : "-"}
             </p>
           </div>
 

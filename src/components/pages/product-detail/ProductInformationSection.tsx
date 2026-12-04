@@ -81,7 +81,7 @@ export function ProductInformationSection({
       icon: "serving",
     },
     {
-      title: "Osmolalitas",
+      title: "Osmolaritas",
       value: info.osmolalityByFlavor?.length
         ? info.osmolalityByFlavor
             .map((item) => `${item.flavor}: ${item.value}`)
@@ -134,9 +134,14 @@ export function ProductInformationSection({
             </h2>
 
 
-            <p className="mt-7 text-base font-medium leading-8 text-[#5f6b76] md:text-lg">
-              {info.background}
-            </p>
+            {info.background?.split("\n\n").map((paragraph) => (
+              <p
+                key={paragraph}
+                className="mt-7 text-base font-medium leading-8 text-[#5f6b76] md:text-lg"
+              >
+                {paragraph}
+              </p>
+            ))}
 
           </div>
 

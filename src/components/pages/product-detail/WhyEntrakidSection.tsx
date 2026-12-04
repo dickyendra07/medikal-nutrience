@@ -6,30 +6,30 @@ export function WhyEntrakidSection({
 
   const items = [
     {
-      title: "Perkembangan Otak",
+      title: "Gizi Seimbang",
       description:
-        "Diperkaya DHA dan Omega 3 untuk mendukung perkembangan fungsi otak anak.",
-      icon:
-        "/images/mednut/products/icons/entrakid/dha-omega-3.svg",
-    },
-    {
-      title: "Pertumbuhan Optimal",
-      description:
-        "Mengandung gizi lengkap untuk membantu mendukung pertumbuhan anak.",
-      icon:
-        "/images/mednut/products/icons/entrakid/dual-protein-source.svg",
-    },
-    {
-      title: "Daya Tahan Tubuh",
-      description:
-        "Kombinasi vitamin dan mineral penting untuk membantu menjaga kesehatan anak.",
+        "Menjaga daya tahan tubuh & mendukung tumbuh kembang anak.",
       icon:
         "/images/mednut/products/icons/entrakid/vitamin-mineral.svg",
     },
     {
-      title: "Pencernaan Sehat",
+      title: "Tinggi Kalori",
       description:
-        "Serat pangan Inulin membantu mendukung kesehatan sistem pencernaan.",
+        "Memenuhi kebutuhan energi harian.",
+      icon:
+        "/images/mednut/products/icons/entrakid/dual-protein-source.svg",
+    },
+    {
+      title: "DHA & Omega 3",
+      description:
+        "Mendukung fungsi otak anak.",
+      icon:
+        "/images/mednut/products/icons/entrakid/dha-omega-3.svg",
+    },
+    {
+      title: "Inulin",
+      description:
+        "Mendukung sistem pencernaan anak.",
       icon:
         "/images/mednut/products/icons/entrakid/serat-pangan-inulin.svg",
     },

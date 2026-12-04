@@ -3,7 +3,10 @@ export type ProductDetail = {
   name: string;
   category: string;
   heroTitle: string;
+  // Paragraphs are separated by a blank line ("\n\n").
   description: string;
+  // Phrases in `description` rendered in italics.
+  italicTerms?: string[];
   theme: {
     primary: string;
     soft: string;
@@ -33,9 +36,9 @@ export const productDetails: ProductDetail[] = [
     slug: "peptibren",
     name: "PEPTIBREN",
     category: "Stroke / Alzheimer",
-    heroTitle: "Dukungan Nutrisi untuk Kebutuhan Stroke dan Alzheimer",
+    heroTitle: "Dukungan Nutrisi untuk Kebutuhan Stroke",
     description:
-      "Peptibren merupakan dukungan nutrisi untuk kondisi dengan tantangan asupan makan, kesulitan menelan, atau kebutuhan makanan bertekstur lembut dan cair. Penggunaannya perlu disesuaikan dengan kondisi pasien serta arahan dokter atau ahli gizi.",
+      "Peptibren merupakan dukungan nutrisi untuk kondisi pasien stroke dengan tantangan asupan makanan, kesulitan mengunyah, atau kebutuhan makanan bertekstur lembut dan cair.\n\nPenggunaan perlu disesuaikan dengan kondisi pasien serta arahan dokter atau ahli gizi.",
     theme: {
       primary: "#DED316",
       soft: "#fbfae6",
@@ -286,7 +289,7 @@ export const productDetails: ProductDetail[] = [
     slug: "nephrisol",
     name: "NEPHRISOL",
     category: "Penyakit Ginjal Kronik Stadium Pradialisis",
-    heroTitle: "Dukungan Nutrisi untuk Menjaga Fungsi Ginjal",
+    heroTitle: "Solusi Nutrisi untuk Penyakit Ginjal Kronik/Predialisis",
     description:
       "Nephrisol membantu melengkapi kebutuhan nutrisi pada kondisi penyakit ginjal kronik stadium pradialisis, dengan formula yang disesuaikan untuk menjaga status gizi dan fungsi ginjal sisa.",
     theme: {
@@ -368,6 +371,7 @@ export const productDetails: ProductDetail[] = [
     heroTitle: "Solusi Gizi dengan Formula Tinggi Protein untuk Pemulihan Pasca Sakit",
     description:
       "Peptisol adalah nutrisi tinggi protein dan zinc untuk kondisi Protein Energy Malnutrition (PEM) guna mempercepat pemulihan luka dan memenuhi kebutuhan protein harian.",
+    italicTerms: ["Protein Energy Malnutrition"],
     theme: {
       primary: "#d85b70",
       soft: "#fff1f2",
