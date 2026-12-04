@@ -48,7 +48,10 @@ export function getNutritionTables(data: ProductNutrition) {
   const sodium = data.nutrition.find((item) => item.name === SODIUM_NAME);
   const macros = data.nutrition.filter((item) => item.name !== SODIUM_NAME);
 
-  const micros = [...data.vitamins];
+  // Micronutrients the lab did not measure are left out of the table.
+  const micros = data.vitamins.filter(
+    (item) => item.value?.trim().toLowerCase() !== "tidak diukur"
+  );
 
   if (sodium) {
     const potassiumIndex = micros.findIndex((item) => item.name === "Kalium");

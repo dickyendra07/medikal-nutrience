@@ -29,6 +29,21 @@ const productBanners: Record<string, string> = {
   pulmosol: "/images/products/banners/pulmosol-banner.png",
 };
 
+// Sets the given terms (e.g. foreign-language phrases) in italics.
+function withItalicTerms(text: string, terms?: string[]) {
+  if (!terms?.length) return text;
+
+  const escaped = terms.map((term) =>
+    term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+  );
+
+  return text
+    .split(new RegExp(`(${escaped.join("|")})`))
+    .map((part, index) =>
+      terms.includes(part) ? <em key={index}>{part}</em> : part
+    );
+}
+
 function getBenefitIcons(product: ProductDetail) {
   const iconMap: Record<string, string[] | undefined> = {
     entrakid: mednutAssets.productIcons.entrakid,
@@ -86,9 +101,14 @@ export function ProductDetailTemplate({ product }: { product: ProductDetail }) {
               {product.heroTitle}
             </h1>
 
-            <p className="mt-6 max-w-3xl text-base font-medium leading-8 text-[#5f6b76] md:text-lg md:leading-9">
-              {product.description}
-            </p>
+            {product.description.split("\n\n").map((paragraph, index) => (
+              <p
+                key={paragraph}
+                className={`${index === 0 ? "mt-6" : "mt-4"} max-w-3xl text-base font-medium leading-8 text-[#5f6b76] md:text-lg md:leading-9`}
+              >
+                {withItalicTerms(paragraph, product.italicTerms)}
+              </p>
+            ))}
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <PurchaseButton

@@ -58,6 +58,8 @@ export type ProductNutrition = {
     packaging?: string;
     storage?: string;
     composition?: string;
+    // Shown under Komposisi; the label differs per product (client wording).
+    specificComposition?: { title: string; items: string[] };
   };
 };
 
@@ -283,7 +285,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
   entrasoy: {
     productInformation: {
       background:
-        "Entrasoy by Entramix merupakan formula dengan 100% protein nabati dari isolat protein kedelai. Entrasoy mengandung tinggi protein, tinggi serat pangan, sumber 12 vitamin dan 8 mineral. Entrasoy bebas laktosa, bebas gluten, dan bebas kolesterol.",
+        "Entrasoy by Entramix merupakan formula dengan 100% protein nabati dari isolat protein kedelai. Entrasoy mengandung tinggi protein, tinggi serat pangan, sumber 12 vitamin dan 8 mineral, bebas laktosa, bebas gluten, dan bebas kolesterol.\n\nEntrasoy cocok untuk kondisi alergi protein hewani, intoleransi laktosa, vegan & vegetarian serta manajemen berat badan",
 
       servingInstruction:
         "Untuk menyajikan 180 mL larutan, tambahkan satu (1) Sachet ENTRASOY by Entramix (± 40 Gram) ke dalam 160 mL air matang hangat, aduk hingga larut.",
@@ -387,30 +389,23 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
     highlights: [
       {
-        title: "100% Protein Nabati",
+        title: "Rendah Kalori & Rendah Lemak",
         description:
-          "Mengandung protein yang berasal dari sumber nabati.",
+          "Mengoptimalkan target penurunan berat badan",
         icon:
-          "/images/mednut/products/icons/entrasoy/protein-nabati.svg",
+          "/images/mednut/products/icons/entrasoy/rendah-lemak.svg",
       },
       {
-        title: "Nutrisi Lengkap dan Seimbang",
+        title: "Bebas Laktosa",
         description:
-          "Membantu melengkapi kebutuhan nutrisi tubuh.",
-        icon:
-          "/images/mednut/products/icons/entrasoy/nutrisi-lengkap.svg",
-      },
-      {
-        title: "Alternatif Nutrisi Non-Susu Sapi",
-        description:
-          "Menjadi pilihan nutrisi bagi individu yang menghindari protein susu sapi.",
+          "Menimalisir resiko saluran cerna",
         icon:
           "/images/mednut/products/icons/entrasoy/bebas-laktosa-gluten.svg",
       },
       {
-        title: "Cocok untuk Pola Diet Vegetarian",
+        title: "Serat Pangan Inulin",
         description:
-          "Dapat menjadi pilihan suplemen nutrisi bagi individu yang menjalani pola diet vegetarian.",
+          "Membantu memelihara kesehatan saluran cerna",
         icon:
           "/images/mednut/products/icons/entrasoy/serat-pangan-inulin.svg",
       },
@@ -448,6 +443,10 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
       composition:
         "Maltodekstrin, Bubuk MCT (mengandung Protein Susu), Sukrosa, Isolat Protein Whey, Konsentrat Protein Whey, Inulin, Premiks Asam Amino (BCAA), Natrium Klorida, Kalsium Karbonat, Mononatrium Fosfat, Bubuk Lemak Nabati (mengandung Protein Susu), Premiks Vitamin & Mineral, Perisa Sintetik (Vanila & Susu).",
+      specificComposition: {
+        title: "Kandungan Utama",
+        items: ["Premiks Asam Amino (BCAA)", "Lemak Rantai Sedang (MCT)"],
+      },
     },
 
     displayName: "Hepatosol",
@@ -544,18 +543,18 @@ export const productNutrition: Record<string, ProductNutrition> = {
         icon: "/images/client-assets/icon/HEPATOSOL/NEW ICON/Tinggi Kalori.svg",
       },
       {
-        title: "Bebas Laktosa & Gluten",
-        description: "Formula nutrisi untuk kebutuhan khusus pasien.",
+        title: "Bebas laktosa dan gluten",
+        description: "lebih mudah ditoleransi oleh pasien intoleransi laktosa & gluten",
         icon: "/images/mednut/products/icons/hepatosol/bebas-laktosa-gluten.svg",
       },
       {
         title: "Diperkaya BCAA",
-        description: "Mengandung asam amino rantai cabang.",
+        description: "menurunkan jumlah asam amino aromatic dalam darah dan pemulihan massa otot",
         icon: "/images/client-assets/icon/HEPATOSOL/NEW ICON/Diperkaya BCAA.svg",
       },
       {
         title: "Sumber Lemak MCT",
-        description: "Sumber energi dari lemak rantai sedang.",
+        description: "mudah diserap sehingga menurunkan resiko diare",
         icon: "/images/client-assets/icon/HEPATOSOL/NEW ICON/sumber-lemak-mct.svg",
       },
     ],
@@ -887,6 +886,10 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
       composition:
         "Maltodekstrin, Protein Whey Terhidrolisa, Lemak Trigliserida Rantai Sedang (mengandung Protein Susu), Isomaltulosa, Bubuk Lemak Nabati, Sukrosa, DHA (mengandung antioksidan Natrium Askorbat, dl-Alfa Tokoferol, Askorbil Palmitat, dan Protein Susu), Perisa Sintetik, Bubuk Pisang, Premiks Mineral & Vitamin.",
+      specificComposition: {
+        title: "Kandungan Utama",
+        items: ["Protein Terhidrolisa Parsial", "Lemak Rantai Sedang (MCT)"],
+      },
     },
 
     variants: [
@@ -967,7 +970,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Protein Whey",
         description:
-          "Protein berbasis peptida / oligomerik yang membantu mendukung proses penyerapan.",
+          "Protein berbasis peptida / oligomerik yang membantu mendukung proses penyerapan yang mudah diserap.",
         icon:
           "/images/mednut/products/icons/oligo/protein-terhidrolisa.svg",
       },
@@ -981,7 +984,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Lemak MCT",
         description:
-          "Mengandung lemak rantai sedang yang mudah dan cepat diserap.",
+          "Mengandung lemak rantai sedang yang mudah dan cepat diserap",
         icon:
           "/images/mednut/products/icons/oligo/lemak-mct.svg",
       },
@@ -1019,6 +1022,10 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
       composition:
         "Dekstrin, Maltodekstrin, Konsentrat Protein Whey, Bubuk MCT, Inulin, Premiks Asam Amino, Natrium Klorida, Mononatrium Fosfat, Kalsium Karbonat, Trikalsium Fosfat",
+      specificComposition: {
+        title: "Nutrisi Spesifik",
+        items: ["Premiks Asam Amino (BCAA & LOLA)", "Lemak Rantai Sedang (MCT)"],
+      },
     },
 
     category: "Clinical Nutrition Formula",
@@ -1113,21 +1120,21 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Tinggi Protein dan BCAA",
         description:
-          "Membantu memenuhi kebutuhan protein serta mendukung pemeliharaan massa otot.",
+          "menurunkan jumlah asam amino aromatic dalam darah dan pemulihan massa otot",
         icon:
           "/images/client-assets/icon/HEPATOSOL/NEW ICON/Diperkaya BCAA.svg",
       },
       {
         title: "Sumber Lemak MCT",
         description:
-          "Mengandung lemak rantai sedang sebagai sumber energi.",
+          "mudah diserap sehingga menurunkan resiko diare",
         icon:
           "/images/client-assets/icon/HEPATOSOL/NEW ICON/sumber-lemak-mct.svg",
       },
       {
-        title: "LOLA",
+        title: "L-ornithine L-aspartate (LOLA)",
         description:
-          "Mengandung L-Ornithine L-Aspartate (LOLA) yang membantu mendukung metabolisme amonia.",
+          "membantu menurunkan kadar amonia yang tinggi",
         icon:
           "/images/client-assets/icon/HEPATOSOL/NEW ICON/Diperkaya BCAA.svg",
       },
@@ -1144,7 +1151,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
         { flavor: "Vanilla", value: "474 mOsm/L" },
       ],
       background:
-        "Peptisol merupakan nutrisi enteral tinggi protein (13 Gram/saji) dengan formula rendah residu untuk membantu memenuhi kebutuhan diet tinggi protein pada fase pemulihan, pasca pembedahan, sarkopenia, peningkatan kebutuhan protein, serta kondisi yang membutuhkan dukungan nutrisi tinggi protein.",
+        "Peptisol merupakan nutrisi enteral tinggi protein (13 Gram/saji) dengan formula rendah residu untuk membantu memenuhi kebutuhan diet tinggi protein pada fase pemulihan, pasca pembedahan, sarkopenia, persiapan endoskopi, serta kondisi yang membutuhkan dukungan protein meningkat.",
 
       servingInstruction:
         "Untuk menyajikan 260 mL larutan, tambahkan satu (1) Sachet PEPTISOL (± 60 Gram) ke dalam 210 mL air matang hangat, aduk hingga larut.",
@@ -1258,21 +1265,28 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Tinggi Protein",
         description:
-          "Mengandung 13 Gram protein per sajian.",
+          "Pemulihan massa otot",
         icon:
           "/images/client-assets/icon/PEPTISOL/NEW ICON/Tinggi Protein 13 grsaji.svg",
       },
       {
+        title: "Rendah Lemak",
+        description:
+          "Meringankan kerja sistem pencernaan dan mencegah mual",
+        icon:
+          "/images/mednut/products/icons/peptisol/rendah-lemak.svg",
+      },
+      {
         title: "Rendah Residu",
         description:
-          "Untuk endoskopi dan operasi.",
+          "Mengurangi volume serta frekuensi tinja",
         icon:
           "/images/mednut/products/icons/oligo/rendah-residu-cepat-serap.svg",
       },
       {
-        title: "Mengandung Zinc",
+        title: "Zinc",
         description:
-          "Membantu mendukung proses pemulihan luka.",
+          "Mendukung proses pemulihan luka",
         icon:
           "/images/mednut/products/icons/peptisol/tinggi-zinc.svg",
       },
@@ -1311,6 +1325,10 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
       composition:
         "Base bubuk, MCT, isolat protein kedelai, serat pangan inulin, bubuk DHA (mengandung antioksidan askorbil palmitat), natrium askorbat, tokoferol, perisa sintetik, penstabil nabati, steviol, premiks vitamin mineral",
+      specificComposition: {
+        title: "Kandungan Nutrisi Khusus",
+        items: ["Premiks Asam Amino (BCAA)"],
+      },
     },
 
     category: "Respiratory Nutrition Formula",
@@ -1389,14 +1407,14 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Rendah Karbohidrat",
         description:
-          "Membantu meminimalkan produksi CO₂ dari metabolisme zat gizi.",
+          "Membantu meminimalkan produksi CO₂ dari metabolisme zat gizi",
         icon:
           "/images/mednut/products/icons/pulmosol/karbohidrat-rendah.svg",
       },
       {
         title: "Tinggi Protein",
         description:
-          "Untuk pemulihan otot-otot pernapasan dan mencegah sarcopenia.",
+          "Untuk pemulihan otot-otot pernapasan dan mencegah sarkopenia",
         icon:
           "/images/mednut/products/icons/pulmosol/tinggi-protein.svg",
       },
@@ -1415,7 +1433,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
     productInformation: {
       background:
-        "Peptibren merupakan nutrisi tinggi energi dan tinggi protein yang membantu memenuhi kebutuhan nutrisi pasien dengan gangguan neurologis seperti stroke, Alzheimer dan demensia dengan kesulitan menelan atau disfagia. Peptibren mengandung nutrien spesifik Kolin, Fosfatidilserin, dan Uridin Monofosfat yang membantu mendukung pemulihan fungsi saraf.",
+        "Peptibren merupakan nutrisi tinggi energi dan tinggi protein yang membantu memenuhi kebutuhan nutrisi pasien dengan gangguan neurologis seperti stroke, Alzheimer dan demensia dengan kesulitan mengunyah atau disfagia.\n\nPeptibren mengandung nutrien spesifik Kolin, Fosfatidilserin, dan Uridin Monofosfat yang membantu mendukung pemulihan fungsi saraf.",
 
       servingInstruction:
         "Untuk menyajikan 250 mL larutan, tambahkan satu (1) sachet PEPTIBREN (± 65 g) ke dalam 200 mL air matang hangat, aduk hingga larut.",
@@ -1444,6 +1462,10 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
       composition:
         "Maltodekstrin, Bubuk Lemak Nabati (mengandung Protein Susu), Kalsium Kaseinat, Isolat Protein Whey (9.4%), Inulin, Sukrosa, Konsentrat Protein Whey (4.2%), Dekstrin, Isomaltulosa, Pemanis Alami Sorbitol, Bubuk Ekstrak Malt, Trikalsium Fosfat, Kolin Bitartrat, Premiks Vitamin dan Mineral, Magnesium Karbonat, Nukleotida, Fosfatidilserin, Dikalium Fosfat, Perisa Sintetik, Pemanis Alami Glikosida Steviol.",
+      specificComposition: {
+        title: "Kandungan Utama",
+        items: ["Kolin", "Fosfatidilserin", "Uridin Monofosfat"],
+      },
     },
 
     category:
@@ -1521,32 +1543,39 @@ export const productNutrition: Record<string, ProductNutrition> = {
     ],
 
     highlightTitle:
-      "Mengapa Peptibren?",
+      "Keunggulan Utama Peptibren",
 
     whySubtitle:
       "Dukungan nutrisi untuk membantu memenuhi kebutuhan pasien stroke dan Alzheimer, terutama dengan tantangan asupan makan.",
 
     highlights: [
       {
-        title: "Dukungan Nutrisi Stroke dan Alzheimer",
+        title: "Tinggi protein",
         description:
-          "Mendukung pemenuhan kebutuhan nutrisi pada pasien stroke dan Alzheimer.",
+          "Untuk pemulihan otot dan mencegah sarkopenia",
+        icon:
+          "/images/mednut/products/icons/peptibren/tinggi-protein.svg",
+      },
+      {
+        title: "Mengandung Nutrisi Spesifik (Kolin, Fosfatidilserin, Uridin Monofosfat)",
+        description:
+          "Mendukung perbaikan membran sel saraf dan daya ingat",
         icon:
           "/images/mednut/products/icons/peptibren/stroke-alzheimer.svg",
       },
       {
-        title: "Mendukung Asupan Nutrisi",
+        title: "Rendah Indeks Glikemik",
         description:
-          "Membantu melengkapi kebutuhan nutrisi ketika pasien mengalami tantangan asupan makan.",
+          "Menjaga stabilitas gula darah & Membantu menekan rasa lapar lebih lama",
         icon:
-          "/images/mednut/products/icons/peptibren/asupan-nutrisi.svg",
+          "/images/mednut/products/icons/peptibren/rendah-indeks-glikemik.svg",
       },
       {
-        title: "Dukungan Nutrisi Harian",
+        title: "Rendah natrium",
         description:
-          "Membantu melengkapi kebutuhan nutrisi sesuai kondisi pasien.",
+          "Mengontrol tekanan darah",
         icon:
-          "/images/mednut/products/icons/peptibren/nutrisi-harian.svg",
+          "/images/mednut/products/icons/peptibren/rendah-natrium.svg",
       },
     ],
   },
