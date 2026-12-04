@@ -274,6 +274,35 @@ export function ProductInformationSection({
               </p>
 
 
+              {info.specificComposition?.items.length ? (
+
+                <div className="mt-10">
+
+                  <h4 className="text-xs font-black uppercase tracking-[0.25em] text-[#111827]">
+                    {info.specificComposition.title}
+                  </h4>
+
+
+                  <div className="mt-5 flex flex-wrap gap-3">
+
+                    {info.specificComposition.items.map((item) => (
+
+                      <span
+                        key={item}
+                        className="rounded-full bg-[#f4fbf8] px-5 py-3 text-sm font-black text-[#374151]"
+                      >
+                        {item}
+                      </span>
+
+                    ))}
+
+                  </div>
+
+                </div>
+
+              ) : null}
+
+
             </div>
 
           ) : null}

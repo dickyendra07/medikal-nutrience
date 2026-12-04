@@ -58,6 +58,8 @@ export type ProductNutrition = {
     packaging?: string;
     storage?: string;
     composition?: string;
+    // Shown under Komposisi; the label differs per product (client wording).
+    specificComposition?: { title: string; items: string[] };
   };
 };
 
@@ -441,6 +443,10 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
       composition:
         "Maltodekstrin, Bubuk MCT (mengandung Protein Susu), Sukrosa, Isolat Protein Whey, Konsentrat Protein Whey, Inulin, Premiks Asam Amino (BCAA), Natrium Klorida, Kalsium Karbonat, Mononatrium Fosfat, Bubuk Lemak Nabati (mengandung Protein Susu), Premiks Vitamin & Mineral, Perisa Sintetik (Vanila & Susu).",
+      specificComposition: {
+        title: "Kandungan Utama",
+        items: ["Premiks Asam Amino (BCAA)", "Lemak Rantai Sedang (MCT)"],
+      },
     },
 
     displayName: "Hepatosol",
@@ -880,6 +886,10 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
       composition:
         "Maltodekstrin, Protein Whey Terhidrolisa, Lemak Trigliserida Rantai Sedang (mengandung Protein Susu), Isomaltulosa, Bubuk Lemak Nabati, Sukrosa, DHA (mengandung antioksidan Natrium Askorbat, dl-Alfa Tokoferol, Askorbil Palmitat, dan Protein Susu), Perisa Sintetik, Bubuk Pisang, Premiks Mineral & Vitamin.",
+      specificComposition: {
+        title: "Kandungan Utama",
+        items: ["Protein Terhidrolisa Parsial", "Lemak Rantai Sedang (MCT)"],
+      },
     },
 
     variants: [
@@ -1012,6 +1022,10 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
       composition:
         "Dekstrin, Maltodekstrin, Konsentrat Protein Whey, Bubuk MCT, Inulin, Premiks Asam Amino, Natrium Klorida, Mononatrium Fosfat, Kalsium Karbonat, Trikalsium Fosfat",
+      specificComposition: {
+        title: "Nutrisi Spesifik",
+        items: ["Premiks Asam Amino (BCAA & LOLA)", "Lemak Rantai Sedang (MCT)"],
+      },
     },
 
     category: "Clinical Nutrition Formula",
@@ -1311,6 +1325,10 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
       composition:
         "Base bubuk, MCT, isolat protein kedelai, serat pangan inulin, bubuk DHA (mengandung antioksidan askorbil palmitat), natrium askorbat, tokoferol, perisa sintetik, penstabil nabati, steviol, premiks vitamin mineral",
+      specificComposition: {
+        title: "Kandungan Nutrisi Khusus",
+        items: ["Premiks Asam Amino (BCAA)"],
+      },
     },
 
     category: "Respiratory Nutrition Formula",
@@ -1444,6 +1462,10 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
       composition:
         "Maltodekstrin, Bubuk Lemak Nabati (mengandung Protein Susu), Kalsium Kaseinat, Isolat Protein Whey (9.4%), Inulin, Sukrosa, Konsentrat Protein Whey (4.2%), Dekstrin, Isomaltulosa, Pemanis Alami Sorbitol, Bubuk Ekstrak Malt, Trikalsium Fosfat, Kolin Bitartrat, Premiks Vitamin dan Mineral, Magnesium Karbonat, Nukleotida, Fosfatidilserin, Dikalium Fosfat, Perisa Sintetik, Pemanis Alami Glikosida Steviol.",
+      specificComposition: {
+        title: "Kandungan Utama",
+        items: ["Kolin", "Fosfatidilserin", "Uridin Monofosfat"],
+      },
     },
 
     category:
