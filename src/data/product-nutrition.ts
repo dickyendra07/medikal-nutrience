@@ -285,7 +285,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
   entrasoy: {
     productInformation: {
       background:
-        "Entrasoy by Entramix merupakan formula dengan 100% protein nabati dari isolat protein kedelai. Entrasoy mengandung tinggi protein, tinggi serat pangan, sumber 12 vitamin dan 8 mineral, bebas laktosa, bebas gluten, dan bebas kolesterol.\n\nEntrasoy cocok untuk kondisi alergi protein hewani, intoleransi laktosa, vegan & vegetarian serta manajemen berat badan.",
+        "Entrasoy by Entramix merupakan formula dengan 100% protein nabati dari isolat protein kedelai. Entrasoy mengandung tinggi protein, tinggi serat pangan, sumber 12 vitamin dan 8 mineral, bebas laktosa, bebas gluten, dan bebas kolesterol.\n\nEntrasoy cocok untuk kondisi alergi protein hewani, intoleransi laktosa, vegan & vegetarian serta manajemen berat badan",
 
       servingInstruction:
         "Untuk menyajikan 180 mL larutan, tambahkan satu (1) Sachet ENTRASOY by Entramix (± 40 Gram) ke dalam 160 mL air matang hangat, aduk hingga larut.",
@@ -391,21 +391,21 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Rendah Kalori & Rendah Lemak",
         description:
-          "Mengoptimalkan target penurunan berat badan.",
+          "Mengoptimalkan target penurunan berat badan",
         icon:
           "/images/mednut/products/icons/entrasoy/rendah-lemak.svg",
       },
       {
         title: "Bebas Laktosa",
         description:
-          "Menimalisir resiko saluran cerna.",
+          "Menimalisir resiko saluran cerna",
         icon:
           "/images/mednut/products/icons/entrasoy/bebas-laktosa-gluten.svg",
       },
       {
         title: "Serat Pangan Inulin",
         description:
-          "Membantu memelihara kesehatan saluran cerna.",
+          "Membantu memelihara kesehatan saluran cerna",
         icon:
           "/images/mednut/products/icons/entrasoy/serat-pangan-inulin.svg",
       },
@@ -543,18 +543,18 @@ export const productNutrition: Record<string, ProductNutrition> = {
         icon: "/images/client-assets/icon/HEPATOSOL/NEW ICON/Tinggi Kalori.svg",
       },
       {
-        title: "Bebas Laktosa dan Gluten",
-        description: "Lebih mudah ditoleransi oleh pasien intoleransi laktosa & gluten.",
+        title: "Bebas laktosa dan gluten",
+        description: "lebih mudah ditoleransi oleh pasien intoleransi laktosa & gluten",
         icon: "/images/mednut/products/icons/hepatosol/bebas-laktosa-gluten.svg",
       },
       {
         title: "Diperkaya BCAA",
-        description: "Menurunkan jumlah asam amino aromatic dalam darah dan pemulihan massa otot.",
+        description: "menurunkan jumlah asam amino aromatic dalam darah dan pemulihan massa otot",
         icon: "/images/client-assets/icon/HEPATOSOL/NEW ICON/Diperkaya BCAA.svg",
       },
       {
         title: "Sumber Lemak MCT",
-        description: "Mudah diserap sehingga menurunkan resiko diare.",
+        description: "mudah diserap sehingga menurunkan resiko diare",
         icon: "/images/client-assets/icon/HEPATOSOL/NEW ICON/sumber-lemak-mct.svg",
       },
     ],
@@ -984,7 +984,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Lemak MCT",
         description:
-          "Mengandung lemak rantai sedang yang mudah dan cepat diserap.",
+          "Mengandung lemak rantai sedang yang mudah dan cepat diserap",
         icon:
           "/images/mednut/products/icons/oligo/lemak-mct.svg",
       },
@@ -1120,21 +1120,21 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Tinggi Protein dan BCAA",
         description:
-          "Menurunkan jumlah asam amino aromatic dalam darah dan pemulihan massa otot.",
+          "menurunkan jumlah asam amino aromatic dalam darah dan pemulihan massa otot",
         icon:
           "/images/client-assets/icon/HEPATOSOL/NEW ICON/Diperkaya BCAA.svg",
       },
       {
         title: "Sumber Lemak MCT",
         description:
-          "Mudah diserap sehingga menurunkan resiko diare.",
+          "mudah diserap sehingga menurunkan resiko diare",
         icon:
           "/images/client-assets/icon/HEPATOSOL/NEW ICON/sumber-lemak-mct.svg",
       },
       {
         title: "L-ornithine L-aspartate (LOLA)",
         description:
-          "Membantu menurunkan kadar amonia yang tinggi.",
+          "membantu menurunkan kadar amonia yang tinggi",
         icon:
           "/images/client-assets/icon/HEPATOSOL/NEW ICON/Diperkaya BCAA.svg",
       },
@@ -1265,28 +1265,28 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Tinggi Protein",
         description:
-          "Pemulihan massa otot.",
+          "Pemulihan massa otot",
         icon:
           "/images/client-assets/icon/PEPTISOL/NEW ICON/Tinggi Protein 13 grsaji.svg",
       },
       {
         title: "Rendah Lemak",
         description:
-          "Meringankan kerja sistem pencernaan dan mencegah mual.",
+          "Meringankan kerja sistem pencernaan dan mencegah mual",
         icon:
           "/images/mednut/products/icons/peptisol/rendah-lemak.svg",
       },
       {
         title: "Rendah Residu",
         description:
-          "Mengurangi volume serta frekuensi tinja.",
+          "Mengurangi volume serta frekuensi tinja",
         icon:
           "/images/mednut/products/icons/oligo/rendah-residu-cepat-serap.svg",
       },
       {
         title: "Zinc",
         description:
-          "Mendukung proses pemulihan luka.",
+          "Mendukung proses pemulihan luka",
         icon:
           "/images/mednut/products/icons/peptisol/tinggi-zinc.svg",
       },
@@ -1407,14 +1407,14 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Rendah Karbohidrat",
         description:
-          "Membantu meminimalkan produksi CO₂ dari metabolisme zat gizi.",
+          "Membantu meminimalkan produksi CO₂ dari metabolisme zat gizi",
         icon:
           "/images/mednut/products/icons/pulmosol/karbohidrat-rendah.svg",
       },
       {
         title: "Tinggi Protein",
         description:
-          "Untuk pemulihan otot-otot pernapasan dan mencegah sarkopenia.",
+          "Untuk pemulihan otot-otot pernapasan dan mencegah sarkopenia",
         icon:
           "/images/mednut/products/icons/pulmosol/tinggi-protein.svg",
       },
@@ -1550,30 +1550,30 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
     highlights: [
       {
-        title: "Tinggi Protein",
+        title: "Tinggi protein",
         description:
-          "Untuk pemulihan otot dan mencegah sarkopenia.",
+          "Untuk pemulihan otot dan mencegah sarkopenia",
         icon:
           "/images/mednut/products/icons/peptibren/tinggi-protein.svg",
       },
       {
         title: "Mengandung Nutrisi Spesifik (Kolin, Fosfatidilserin, Uridin Monofosfat)",
         description:
-          "Mendukung perbaikan membran sel saraf dan daya ingat.",
+          "Mendukung perbaikan membran sel saraf dan daya ingat",
         icon:
           "/images/mednut/products/icons/peptibren/stroke-alzheimer.svg",
       },
       {
         title: "Rendah Indeks Glikemik",
         description:
-          "Menjaga stabilitas gula darah & Membantu menekan rasa lapar lebih lama.",
+          "Menjaga stabilitas gula darah & Membantu menekan rasa lapar lebih lama",
         icon:
           "/images/mednut/products/icons/peptibren/rendah-indeks-glikemik.svg",
       },
       {
-        title: "Rendah Natrium",
+        title: "Rendah natrium",
         description:
-          "Mengontrol tekanan darah.",
+          "Mengontrol tekanan darah",
         icon:
           "/images/mednut/products/icons/peptibren/rendah-natrium.svg",
       },

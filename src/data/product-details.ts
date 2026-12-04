@@ -239,7 +239,7 @@ export const productDetails: ProductDetail[] = [
     slug: "nephrisol-d",
     name: "NEPHRISOL-D",
     category: "Penyakit Ginjal Kronik Stadium Dialisis",
-    heroTitle: "Solusi Gizi Penyakit Ginjal Kronik Stadium Dialisis",
+    heroTitle: "Solusi Gizi Penyakit Ginjal Kronik stadium Dialisis",
     description:
       "Nephrisol-D diformulasikan untuk membantu memenuhi kebutuhan nutrisi penyakit ginjal kronik stadium dialisis, guna mendukung kondisi tubuh dan energi harian.",
     theme: {
@@ -402,7 +402,7 @@ export const productDetails: ProductDetail[] = [
     category: "Sistem Pernapasan",
     heroTitle: "Solusi Gizi Masalah Pernapasan",
     description:
-      "Pulmosol merupakan inovasi terbaru dari Medikal Nutrience sebagai produk pertama di Indonesia yang diformulasi untuk membantu meringankan sesak napas karena gangguan pernapasan (PPOK, Asma, Pneumonia, dan TB Paru).",
+      "Pulmosol merupakan inovasi terbaru dari Medikal Nutrience sebagai produk pertama di Indonesia yang diformulasi untuk membantu meringankan sesak napas karena gangguan pernapasan (PPOK, Asma, Pneumonia, dan TB Paru)",
     theme: {
       primary: "#1e3a8a",
       soft: "#eff6ff",

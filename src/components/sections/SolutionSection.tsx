@@ -59,7 +59,7 @@ const solutions: Solution[] = [
     eyebrow: "Solusi Sistem Saraf",
     title: "Dukungan Kesehatan Saraf (Stroke)",
     description:
-      "Dukungan nutrisi untuk menjaga kesehatan saraf termasuk dengan tantangan asupan makanan dan kesulitan mengunyah.",
+      "Dukungan nutrisi untuk menjaga kesehatan saraf termasuk dengan tantangan asupan makanan dan kesulitan mengunyah",
     image: "/images/mednut/solutions/front-facing/peptibren.png",
     accent: "#f2b705",
     buttonTextColor: "#3f3100",
@@ -84,7 +84,7 @@ const solutions: Solution[] = [
     tab: "Pencernaan",
     icon: "digestive",
     eyebrow: "Solusi Pencernaan",
-    title: "Nutrisi Cepat Cerna untuk Gangguan Saluran Cerna",
+    title: "Nutrisi cepat cerna untuk gangguan saluran cerna",
     description:
       "Nutrisi dengan protein dan lemak yang lebih cepat diserap tubuh untuk memelihara kesehatan saluran cerna.",
     image: "/images/mednut/solutions/front-facing/oligo.png",

@@ -8,28 +8,28 @@ export function WhyEntrakidSection({
     {
       title: "Gizi Seimbang",
       description:
-        "Menjaga daya tahan tubuh & mendukung tumbuh kembang anak.",
+        "Menjaga daya tahan tubuh & mendukung tumbuh kembang anak",
       icon:
         "/images/mednut/products/icons/entrakid/vitamin-mineral.svg",
     },
     {
-      title: "Tinggi Kalori",
+      title: "Tinggi kalori",
       description:
-        "Memenuhi kebutuhan energi harian.",
+        "Memenuhi kebutuhan energi harian",
       icon:
         "/images/mednut/products/icons/entrakid/dual-protein-source.svg",
     },
     {
       title: "DHA & Omega 3",
       description:
-        "Mendukung fungsi otak anak.",
+        "Mendukung fungsi otak anak",
       icon:
         "/images/mednut/products/icons/entrakid/dha-omega-3.svg",
     },
     {
       title: "Inulin",
       description:
-        "Mendukung sistem pencernaan anak.",
+        "Mendukung sistem pencernaan anak",
       icon:
         "/images/mednut/products/icons/entrakid/serat-pangan-inulin.svg",
     },
