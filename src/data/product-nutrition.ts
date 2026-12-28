@@ -714,7 +714,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Khusus untuk Ginjal Non Dialisis",
         description:
-          "Diformulasikan untuk pasien ginjal kronik stadium pradialisis.",
+          "Kebutuhan nutrisi Anda berbeda tergantung pada stadium ginjal kronik. Kami menyediakan formula presisi stadium Pra-Dialisis dan Dialisis.",
         icon:
           "/images/mednut/products/icons/nephrisol/ginjal-non-dialisis.svg",
       },
@@ -870,7 +870,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Khusus untuk Ginjal Non Dialisis",
         description:
-          "Diformulasikan untuk pasien ginjal kronik stadium pradialisis.",
+          "Kebutuhan nutrisi Anda berbeda tergantung pada stadium ginjal kronik. Kami menyediakan formula presisi stadium Pra-Dialisis dan Dialisis.",
         icon:
           "/images/mednut/products/icons/nephrisol/ginjal-non-dialisis.svg",
       },
