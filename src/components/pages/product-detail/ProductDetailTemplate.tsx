@@ -344,18 +344,21 @@ function EntrakidMerakidsSection({ product }: { product: ProductDetail }) {
   const activities = [
     {
       title: "MERAKIDS Coloring Fun",
+      file: "/downloads/merakids/merakids-petualangan-mewarnai.pdf",
       description:
         "Aktivitas mewarnai seru untuk melatih kreativitas, fokus, dan motorik anak.",
       color: "#25adc7",
     },
     {
       title: "My Little Diary",
+      file: "/downloads/merakids/merakids-my-little-diary.pdf",
       description:
         "Tempat si kecil mencatat aktivitas, perasaan, dan momen seru setiap hari.",
       color: "#2687cf",
     },
     {
       title: "Fun Origami Guide",
+      file: "/downloads/merakids/merakids-origami.pdf",
       description:
         "Tutorial origami sederhana untuk melatih kreativitas dan koordinasi anak.",
       color: "#2227d8",
@@ -412,7 +415,8 @@ function EntrakidMerakidsSection({ product }: { product: ProductDetail }) {
               </div>
 
               <a
-                href="/support-system"
+                href={activity.file}
+                download
                 className="inline-flex w-fit rounded-full bg-[#f7b500] px-7 py-4 text-xs font-black uppercase tracking-wide text-white shadow-lg shadow-black/10 transition hover:-translate-y-0.5"
               >
                 Download Content
