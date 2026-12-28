@@ -277,7 +277,7 @@ export const productDetails: ProductDetail[] = [
     crossSell: {
       title: "Belum Menjalani Dialisis?",
       description:
-        "Jika Anda masih dalam tahap awal gangguan ginjal, tersedia pilihan nutrisi yang sesuai.",
+        "Jika Anda masih dalam stadium awal gangguan ginjal, tersedia pilihan nutrisi yang sesuai.",
       buttonLabel: "Lihat Nephrisol",
       href: "/produk/nephrisol",
     },
@@ -331,7 +331,7 @@ export const productDetails: ProductDetail[] = [
     },
     closingTitle: "Temukan Dukungan Nutrisi yang Sesuai untuk Kondisi Ginjal Anda",
     closingDescription:
-      "Pilih formula nutrisi yang sesuai dengan tahap kondisi ginjal Anda.",
+      "Pilih formula nutrisi yang sesuai dengan stadium kondisi ginjal Anda.",
   },
   {
     slug: "oligo",

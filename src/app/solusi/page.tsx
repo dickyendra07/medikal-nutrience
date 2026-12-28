@@ -74,7 +74,7 @@ const featuredSolutions = [
   {
     title: "Nephrisol",
     headline: "Belum Menjalani Dialisis?",
-    description: "Jika Anda masih dalam tahap awal gangguan ginjal, tersedia pilihan nutrisi yang sesuai.",
+    description: "Jika Anda masih dalam stadium awal gangguan ginjal, tersedia pilihan nutrisi yang sesuai.",
     image: "/images/mednut/products/front/nephrisol-cappucino.png",
     href: "/produk/nephrisol",
     color: "#6b21a8",

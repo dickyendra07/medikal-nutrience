@@ -98,6 +98,19 @@ export const productNutrition: Record<string, ProductNutrition> = {
       "Per sajian mengandung nutrisi lengkap untuk mendukung tumbuh kembang anak.",
     serving: "Per Sajian Entrakid",
 
+    variants: [
+      {
+        name: "Coklat",
+        image:
+          "/images/mednut/products/front/entrakid-cokelat.png",
+      },
+      {
+        name: "Vanilla",
+        image:
+          "/images/mednut/products/front/entrakid-vanila.png",
+      },
+    ],
+
     nutrition: [
       { name: "Energi", value: "200", unit: "kkal" },
       { name: "Energi dari lemak", value: "65", unit: "kkal" },
@@ -230,27 +243,26 @@ export const productNutrition: Record<string, ProductNutrition> = {
     ],
 
     vitamins: [
-      { name: "Vitamin A", value: "20% AKG", unit: "mcg" },
-      { name: "Vitamin B1", value: "15% AKG", unit: "mg" },
-      { name: "Vitamin B2", value: "15% AKG", unit: "mg" },
-      { name: "Vitamin B3", value: "15% AKG", unit: "mg" },
-      { name: "Vitamin B5", value: "15% AKG", unit: "mg" },
-      { name: "Vitamin B6", value: "20% AKG", unit: "mg" },
-      { name: "Asam folat", value: "15% AKG", unit: "mcg" },
-      { name: "Vitamin B12", value: "15% AKG", unit: "mcg" },
-      { name: "Vitamin C", value: "30% AKG", unit: "mg" },
-      { name: "Vitamin D3", value: "15% AKG", unit: "mcg" },
-      { name: "Vitamin E", value: "15% AKG", unit: "mg" },
-      { name: "Biotin", value: "10% AKG", unit: "mcg" },
-      { name: "Kalium", value: "2% AKG", unit: "mg" },
-      { name: "Kalsium", value: "15% AKG", unit: "mg" },
-      { name: "Magnesium", value: "15% AKG", unit: "mg" },
-      { name: "Fosfor", value: "20% AKG", unit: "mg" },
-      { name: "Besi", value: "20% AKG", unit: "mg" },
-      { name: "Yodium", value: "15% AKG", unit: "mcg" },
-      { name: "Selenium", value: "15% AKG", unit: "mcg" },
-      { name: "Kromium", value: "15% AKG" },
-      { name: "Seng", value: "15% AKG", unit: "mg" },
+      { name: "Vitamin A", value: "63", unit: "mcg" },
+      { name: "Vitamin B1", value: "0.13", unit: "mg" },
+      { name: "Vitamin B2", value: "0.14", unit: "mg" },
+      { name: "Vitamin B3", value: "1.9", unit: "mg" },
+      { name: "Vitamin B5", value: "0.48", unit: "mg" },
+      { name: "Vitamin B6", value: "0.16", unit: "mg" },
+      { name: "Asam folat", value: "40", unit: "mcg" },
+      { name: "Vitamin B12", value: "0.25", unit: "mcg" },
+      { name: "Vitamin C", value: "7.9", unit: "mg" },
+      { name: "Vitamin D3", value: "1.4", unit: "mcg" },
+      { name: "Vitamin E", value: "1.4", unit: "mg" },
+      { name: "Biotin", value: "2.7", unit: "mcg" },
+      { name: "Kalium", value: "95", unit: "mg" },
+      { name: "Kalsium", value: "125", unit: "mg" },
+      { name: "Magnesium", value: "48", unit: "mg" },
+      { name: "Fosfor", value: "110", unit: "mg" },
+      { name: "Besi", value: "2", unit: "mg" },
+      { name: "Yodium", value: "14", unit: "mcg" },
+      { name: "Selenium", value: "2.7", unit: "mcg" },
+      { name: "Seng", value: "1.2", unit: "mg" },
     ],
     components: [
       { name: "Zat Gizi Lainnya", value: "-" },
@@ -544,17 +556,17 @@ export const productNutrition: Record<string, ProductNutrition> = {
       },
       {
         title: "Bebas laktosa dan gluten",
-        description: "lebih mudah ditoleransi oleh pasien intoleransi laktosa & gluten",
+        description: "Lebih mudah ditoleransi oleh pasien intoleransi laktosa & gluten",
         icon: "/images/mednut/products/icons/hepatosol/bebas-laktosa-gluten.svg",
       },
       {
         title: "Diperkaya BCAA",
-        description: "menurunkan jumlah asam amino aromatic dalam darah dan pemulihan massa otot",
+        description: "Menurunkan jumlah asam amino aromatik dalam darah dan pemulihan massa otot",
         icon: "/images/client-assets/icon/HEPATOSOL/NEW ICON/Diperkaya BCAA.svg",
       },
       {
         title: "Sumber Lemak MCT",
-        description: "mudah diserap sehingga menurunkan resiko diare",
+        description: "Mudah diserap sehingga menurunkan resiko diare",
         icon: "/images/client-assets/icon/HEPATOSOL/NEW ICON/sumber-lemak-mct.svg",
       },
     ],
@@ -568,7 +580,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
     productInformation: {
       background:
-        "Nephrisol diformulasikan secara khusus untuk membantu memenuhi kebutuhan gizi pasien ginjal kronik tahap pradialisis dengan diet rendah protein dan tinggi kalori serta berbagai mikronutrien yang sesuai. Nephrisol merupakan sumber 13 vitamin dan 6 mineral, rendah laktosa, dan sumber serat pangan.",
+        "Nephrisol diformulasikan secara khusus untuk membantu memenuhi kebutuhan gizi pasien ginjal kronik stadium pradialisis dengan diet rendah protein dan tinggi kalori serta berbagai mikronutrien yang sesuai. Nephrisol merupakan sumber 13 vitamin dan 6 mineral, rendah laktosa, dan sumber serat pangan.",
 
       servingInstruction:
         "Untuk menyajikan 250 mL larutan, tambahkan satu (1) Sachet NEPHRISOL (± 67 Gram) ke dalam 200 mL air matang hangat, aduk hingga larut.",
@@ -614,7 +626,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
     title: "Nutrition Facts",
     subtitle:
-      "Informasi nutrisi lengkap untuk membantu memenuhi kebutuhan pasien ginjal kronik tahap pradialisis.",
+      "Informasi nutrisi lengkap untuk membantu memenuhi kebutuhan pasien ginjal kronik stadium pradialisis.",
 
     serving: "Per Sajian Nephrisol",
 
@@ -672,11 +684,11 @@ export const productNutrition: Record<string, ProductNutrition> = {
 
     highlights: [
       {
-        title: "Kandungan Mikronutrien",
+        title: "Rendah Gula dan Laktosa",
         description:
-          "Memiliki kandungan natrium, kalium, dan fosfor yang rendah.",
+          "Diformulasikan rendah gula dan rendah laktosa untuk mendukung toleransi konsumsi.",
         icon:
-          "/images/client-assets/icon/NEPHRISOL/NEW ICON/Kandungan Mikronutrien.svg",
+          "/images/client-assets/icon/NEPHRISOL/Website Icon-18.svg",
       },
       {
         title: "Tinggi Energi",
@@ -686,9 +698,23 @@ export const productNutrition: Record<string, ProductNutrition> = {
           "/images/mednut/products/icons/nephrisol-d/tinggi-energi.svg",
       },
       {
+        title: "Rendah Protein",
+        description:
+          "Membantu memenuhi kebutuhan protein penyakit ginjal kronik stadium pradialisis.",
+        icon:
+          "/images/mednut/products/icons/nephrisol/rendah-protein.svg",
+      },
+      {
+        title: "Kandungan Mikronutrien",
+        description:
+          "Memiliki kandungan natrium, kalium, dan fosfor yang rendah.",
+        icon:
+          "/images/client-assets/icon/NEPHRISOL/NEW ICON/Kandungan Mikronutrien.svg",
+      },
+      {
         title: "Khusus untuk Ginjal Non Dialisis",
         description:
-          "Diformulasikan untuk pasien ginjal kronik tahap pradialisis.",
+          "Diformulasikan untuk pasien ginjal kronik stadium pradialisis.",
         icon:
           "/images/mednut/products/icons/nephrisol/ginjal-non-dialisis.svg",
       },
@@ -844,7 +870,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Khusus untuk Ginjal Non Dialisis",
         description:
-          "Diformulasikan untuk pasien ginjal kronik tahap pradialisis.",
+          "Diformulasikan untuk pasien ginjal kronik stadium pradialisis.",
         icon:
           "/images/mednut/products/icons/nephrisol/ginjal-non-dialisis.svg",
       },
@@ -1120,21 +1146,21 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Tinggi Protein dan BCAA",
         description:
-          "menurunkan jumlah asam amino aromatic dalam darah dan pemulihan massa otot",
+          "Menurunkan jumlah asam amino aromatic dalam darah dan pemulihan massa otot",
         icon:
           "/images/client-assets/icon/HEPATOSOL/NEW ICON/Diperkaya BCAA.svg",
       },
       {
         title: "Sumber Lemak MCT",
         description:
-          "mudah diserap sehingga menurunkan resiko diare",
+          "Mudah diserap sehingga menurunkan resiko diare",
         icon:
           "/images/client-assets/icon/HEPATOSOL/NEW ICON/sumber-lemak-mct.svg",
       },
       {
-        title: "L-ornithine L-aspartate (LOLA)",
+        title: "L-Ornithine L-Aspartate (LOLA)",
         description:
-          "membantu menurunkan kadar amonia yang tinggi",
+          "Membantu menurunkan kadar amonia yang tinggi",
         icon:
           "/images/client-assets/icon/HEPATOSOL/NEW ICON/Diperkaya BCAA.svg",
       },
@@ -1151,7 +1177,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
         { flavor: "Vanilla", value: "474 mOsm/L" },
       ],
       background:
-        "Peptisol merupakan nutrisi enteral tinggi protein (13 Gram/saji) dengan formula rendah residu untuk membantu memenuhi kebutuhan diet tinggi protein pada fase pemulihan, pasca pembedahan, sarkopenia, persiapan endoskopi, serta kondisi yang membutuhkan dukungan protein meningkat.",
+        "Peptisol merupakan nutrisi tinggi protein (13 Gram/saji) dengan formula rendah residu untuk membantu memenuhi kebutuhan diet tinggi protein pada fase pemulihan, pasca pembedahan, sarkopenia, persiapan endoskopi, serta kondisi yang membutuhkan dukungan protein meningkat.",
 
       servingInstruction:
         "Untuk menyajikan 260 mL larutan, tambahkan satu (1) Sachet PEPTISOL (± 60 Gram) ke dalam 210 mL air matang hangat, aduk hingga larut.",
@@ -1566,7 +1592,7 @@ export const productNutrition: Record<string, ProductNutrition> = {
       {
         title: "Rendah Indeks Glikemik",
         description:
-          "Menjaga stabilitas gula darah & Membantu menekan rasa lapar lebih lama",
+          "Menjaga stabilitas gula darah dan membantu menekan rasa lapar lebih lama",
         icon:
           "/images/mednut/products/icons/peptibren/rendah-indeks-glikemik.svg",
       },

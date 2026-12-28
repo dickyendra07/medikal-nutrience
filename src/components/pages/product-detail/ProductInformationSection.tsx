@@ -151,7 +151,8 @@ export function ProductInformationSection({
 
             <div className="mt-16">
 
-              <h3 className="text-center text-2xl font-black text-[#111827] md:text-3xl">
+              {/* Bold, not Black: at weight 900 the dot of "i" merges and reads as "Detall". */}
+              <h3 className="text-center text-2xl font-bold text-[#111827] md:text-3xl">
                 Detail Produk
               </h3>
 
