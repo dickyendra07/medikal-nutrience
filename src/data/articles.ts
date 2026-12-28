@@ -87,7 +87,7 @@ export const articles: Article[] = [
       "Memahami Kebutuhan Nutrisi untuk Pasien dengan Gangguan Ginjal",
     category: "Ginjal",
     excerpt:
-      "Setiap tahap kondisi ginjal membutuhkan pendekatan nutrisi yang berbeda sesuai kebutuhan tubuh.",
+      "Setiap stadium kondisi ginjal membutuhkan pendekatan nutrisi yang berbeda sesuai kebutuhan tubuh.",
     image:
       "/images/mednut/solutions/solution-ginjal-nephrisol.png",
     date: "22 Juli 2026",
@@ -103,7 +103,7 @@ export const articles: Article[] = [
     ],
     author: "Medikal Nutrience",
     keyPoints: [
-      "Kebutuhan nutrisi pasien ginjal dapat berbeda pada setiap tahap kondisi.",
+      "Kebutuhan nutrisi pasien ginjal dapat berbeda pada setiap stadium kondisi.",
       "Pemilihan nutrisi perlu mempertimbangkan kebutuhan tubuh.",
       "Informasi nutrisi membantu pasien memahami pilihan yang tersedia.",
     ],

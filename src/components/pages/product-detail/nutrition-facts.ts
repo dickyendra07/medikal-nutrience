@@ -5,6 +5,11 @@ import type {
 
 const SODIUM_NAME = "Garam / Natrium";
 
+// Nutrients the lab did not measure are left out of both tables.
+function isMeasured(item: NutritionItem) {
+  return item.value?.trim().toLowerCase() !== "tidak diukur";
+}
+
 // "Vitamin K1 10 mcg" -> { name: "Vitamin K1", value: "10", unit: "mcg" }
 const COMPONENT_PATTERN = /^(.+?)\s+(\d[\d.,]*)\s*([A-Za-zµ]+)$/;
 
@@ -46,12 +51,10 @@ function expandComponent(component: NutritionItem): NutritionItem[] {
  */
 export function getNutritionTables(data: ProductNutrition) {
   const sodium = data.nutrition.find((item) => item.name === SODIUM_NAME);
-  const macros = data.nutrition.filter((item) => item.name !== SODIUM_NAME);
-
-  // Micronutrients the lab did not measure are left out of the table.
-  const micros = data.vitamins.filter(
-    (item) => item.value?.trim().toLowerCase() !== "tidak diukur"
+  const macros = data.nutrition.filter(
+    (item) => item.name !== SODIUM_NAME && isMeasured(item)
   );
+  const micros = data.vitamins.filter(isMeasured);
 
   if (sodium) {
     const potassiumIndex = micros.findIndex((item) => item.name === "Kalium");

@@ -78,7 +78,7 @@ export function AssessmentResultCard({
       <div className="flex flex-col gap-3 sm:flex-row">
         <Link
           href={result.ctaUrl}
-          className="flex-1 rounded-full bg-[#006b3f] px-7 py-4 text-center text-sm font-black text-white transition hover:bg-[#004b34]"
+          className="flex-1 rounded-full bg-[#006b3f] px-7 py-4 text-center text-sm font-bold text-white transition hover:bg-[#004b34]"
         >
           Detail Produk
         </Link>

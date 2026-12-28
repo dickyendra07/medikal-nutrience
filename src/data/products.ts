@@ -58,7 +58,7 @@ export const productList = [
     category: "Ginjal",
     tagline: "Nutrisi khusus untuk kebutuhan dialisis.",
     description:
-      "Diformulasikan untuk membantu mendukung kebutuhan nutrisi pada tahap dialisis.",
+      "Diformulasikan untuk membantu mendukung kebutuhan nutrisi pada stadium dialisis.",
     color: "from-[#9333ea] to-[#4c1d95]",
     benefits: ["Ginjal", "Dialisis", "CKD support"],
   },

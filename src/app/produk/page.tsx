@@ -105,7 +105,7 @@ const medicalProducts = [
     name: "Nephrisol-D",
     category: "Ginjal",
     description:
-      "Dukungan nutrisi untuk penyakit ginjal kronik tahap dialisis",
+      "Dukungan nutrisi untuk penyakit ginjal kronik stadium dialisis",
     logo: mednutAssets.productLogos.nephrisolD,
     image: mednutAssets.scenes.nephrisolPair,
     href: "/produk/nephrisol-d",

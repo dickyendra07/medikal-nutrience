@@ -273,7 +273,7 @@ function RecipeSection({ color, recipes }: { color: string; recipes: FimaRecipe[
                   {recipe.excerpt}
                 </p>
 
-                <div className="mt-6 flex items-center gap-2 text-sm font-black" style={{ color }}>
+                <div className="mt-6 flex items-center gap-2 text-sm font-bold" style={{ color }}>
                   <span>Baca Detail Resep</span>
                   <span className="transition group-hover:translate-x-1">→</span>
                 </div>
@@ -357,7 +357,7 @@ function ListingSection({
                 {item.description}
               </p>
 
-              <div className="mt-6 flex items-center gap-2 text-sm font-black" style={{ color }}>
+              <div className="mt-6 flex items-center gap-2 text-sm font-bold" style={{ color }}>
                 <span>Pelajari Detail</span>
                 <span className="transition group-hover:translate-x-1">→</span>
               </div>
